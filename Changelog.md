@@ -5,8 +5,8 @@
 
 ## Changed Features
 * Difficulty is now a bit smarter
-** Piling up Malusschaden and additional Malus does not go below -5
-** Roll query now enumerated between -5 and +5 with the default being 0 
+  * Piling up Malusschaden and additional Malus does not go below -5
+  * Roll query now enumerated between -5 and +5 with the default being 0 
 
 # 1.0
 ## New Features
