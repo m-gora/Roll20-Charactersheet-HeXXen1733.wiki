@@ -1,3 +1,7 @@
+# 1.0.2
+## Bugfixes
+* Fixed the skill calculation of Hexenkunst
+
 # 1.0.1
 ## New Features
 * Added mechanic - Ambition and Rage
