@@ -1,3 +1,17 @@
+# 1.0.3
+# New Features
+* Added Bonus Fields for max Coups and max Ideas
+
+# Bugfixes
+* Changes to Blessings and Corruption
+  * Blessings and Corruption are now numeric field
+  * Blessings can be any number between 0 and 5
+  * The maximum amount of Blessings is reduced by the number of corruption
+  * Gaining a Blessing reduces the amount of Rage now and vice versa
+* Ambition is no longer reducing Rage and vice versa
+* Imperviousness is now correctly added to the maximum HP
+* Reflexes is now correctly added to the Initiative
+
 # 1.0.2
 ## Bugfixes
 * Fixed the skill calculation of Hexenkunst
@@ -10,7 +24,7 @@
 ## Changed Features
 * Difficulty is now a bit smarter
   * Piling up Malusschaden and additional Malus does not go below -5
-  * Roll query now enumerated between -5 and +5 with the default being 0 
+  * Roll query now enumerated between -5 and +5 with the default being 0
 
 # 1.0
 ## New Features
