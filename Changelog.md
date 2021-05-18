@@ -11,6 +11,8 @@
 * Ambition is no longer reducing Rage and vice versa
 * Imperviousness is now correctly added to the maximum HP
 * Reflexes is now correctly added to the Initiative
+* All Damage Types are now set to 0 initially by a sheet worker script
+  `Note that this will override currently set damage types. Unfortunately I can't automatically detect whether it's the initial Setting or set by the player.`
 
 # 1.0.2
 ## Bugfixes
