@@ -1,8 +1,8 @@
 # 1.0.3
-# New Features
+## New Features
 * Added Bonus Fields for max Coups and max Ideas
 
-# Bugfixes
+## Bugfixes
 * Changes to Blessings and Corruption
   * Blessings and Corruption are now numeric field
   * Blessings can be any number between 0 and 5
@@ -12,7 +12,7 @@
 * Imperviousness is now correctly added to the maximum HP
 * Reflexes is now correctly added to the Initiative
 * All Damage Types are now set to 0 initially by a sheet worker script
-  `Note that this will override currently set damage types. Unfortunately I can't automatically detect whether it's the initial Setting or set by the player.`
+  * `Note that this will override currently set damage types. Unfortunately I can't automatically detect whether it's the initial Setting or set by the player.`
 
 # 1.0.2
 ## Bugfixes
