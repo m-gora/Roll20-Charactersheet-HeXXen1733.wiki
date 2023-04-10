@@ -1,3 +1,14 @@
+# 1.1.0
+## New Features
+* Added support for conditions
+* Added support for buffer hp
+
+## Bugfixes
+* Capping out corruption at 5, since it's the maximum a player can reach anyway
+* Fixed typography where it was inconsistent (mainly headlines)
+* Made readonly fields bold, so it's easier to see
+
+
 # 1.0.3
 ## New Features
 * Added Bonus Fields for max Coups and max Ideas
