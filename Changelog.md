@@ -4,7 +4,7 @@
 * Added support for buffer hp
 
 ## Bugfixes
-* Capping out corruption at 5, since it's the maximum a player can reach anyway
+* Capping out corruption at wilpower value instead of 100
 * Fixed typography where it was inconsistent (mainly headlines)
 * Made readonly fields bold, so it's easier to see
 
